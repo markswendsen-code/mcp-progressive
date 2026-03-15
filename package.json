@@ -1,0 +1,35 @@
+{
+  "name": "@striderlabs/mcp-progressive",
+  "version": "1.0.0",
+  "description": "Progressive Insurance MCP connector for personal AI agents",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "striderlabs-mcp-progressive": "dist/index.js"
+  },
+  "scripts": {
+    "build": "node build.js",
+    "start": "node dist/index.js",
+    "dev": "node build.js && node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "progressive",
+    "insurance",
+    "ai",
+    "agent"
+  ],
+  "author": "StrideLabs",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "esbuild": "^0.20.0",
+    "typescript": "^5.3.3"
+  },
+  "mcp": {
+    "id": "io.github.striderlabs/progressive"
+  }
+}
